@@ -424,6 +424,7 @@
         "type": "codeforces",
         "id": "2272G",
         "name": "Ranges",
+        "rating": 2400,
         "tags": [
           "data structures",
           "divide and conquer",
@@ -450,6 +451,7 @@
         "type": "codeforces",
         "id": "2272F",
         "name": "Tree Reduction Game",
+        "rating": 2300,
         "tags": [
           "dfs and similar",
           "dp",
@@ -477,6 +479,7 @@
         "type": "codeforces",
         "id": "2272E",
         "name": "Memory Cell Interception",
+        "rating": 2100,
         "tags": [
           "binary search",
           "greedy",
@@ -503,6 +506,7 @@
         "type": "codeforces",
         "id": "2272D",
         "name": "Connecting the Conflicts",
+        "rating": 1700,
         "tags": [
           "brute force",
           "constructive algorithms",
@@ -530,6 +534,7 @@
         "type": "codeforces",
         "id": "2272C",
         "name": "Yet Another Black Cell Problem",
+        "rating": 1300,
         "tags": [
           "binary search",
           "constructive algorithms",
@@ -557,6 +562,7 @@
         "type": "codeforces",
         "id": "2272B",
         "name": "Frogs Jump",
+        "rating": 1000,
         "tags": [
           "constructive algorithms",
           "greedy"
@@ -582,6 +588,7 @@
         "type": "codeforces",
         "id": "2272A",
         "name": "Maximize One MEX",
+        "rating": 800,
         "tags": [
           "brute force",
           "constructive algorithms",
@@ -634,6 +641,7 @@
         "type": "codeforces",
         "id": "2277F",
         "name": "Token Re-Moving",
+        "rating": 2400,
         "tags": [
           "data structures",
           "dfs and similar",
@@ -661,6 +669,7 @@
         "type": "codeforces",
         "id": "2277E",
         "name": "Tree Guessing",
+        "rating": 2400,
         "tags": [
           "constructive algorithms",
           "interactive",
@@ -687,6 +696,7 @@
         "type": "codeforces",
         "id": "2277D2",
         "name": "Number Operating (Hard Version)",
+        "rating": 2300,
         "tags": [
           "bitmasks",
           "brute force",
@@ -714,6 +724,7 @@
         "type": "codeforces",
         "id": "2277D1",
         "name": "Number Operating (Easy Version)",
+        "rating": 1700,
         "tags": [
           "binary search",
           "bitmasks",
@@ -741,6 +752,7 @@
         "type": "codeforces",
         "id": "2277C",
         "name": "Edge Addeleting",
+        "rating": 1300,
         "tags": [
           "dfs and similar",
           "greedy",
@@ -767,6 +779,7 @@
         "type": "codeforces",
         "id": "2277B",
         "name": "Sequence Decreasing",
+        "rating": 900,
         "tags": [
           "constructive algorithms",
           "greedy"
@@ -792,6 +805,7 @@
         "type": "codeforces",
         "id": "2277A",
         "name": "Subset Selecting",
+        "rating": 800,
         "tags": [
           "greedy"
         ],
