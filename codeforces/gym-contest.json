@@ -28389,5 +28389,45 @@
     "phase": "FINISHED",
     "contestUrl": "https://codeforces.com/gym/106882",
     "standingsUrl": "https://codeforces.com/gym/106882/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "OCPC 2025 Winter, Day 5: Pizza Contest",
+    "duration": 18000,
+    "participantNumber": 0,
+    "id": 106885,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106885",
+    "standingsUrl": "https://codeforces.com/gym/106885/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "Harvard Computing Cup Qualification Round",
+    "duration": 10800,
+    "participantNumber": 0,
+    "id": 106884,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106884",
+    "standingsUrl": "https://codeforces.com/gym/106884/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "OCPC 2026 Winter, Day 6: Pizza Contest 3",
+    "duration": 18000,
+    "participantNumber": 0,
+    "id": 106887,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106887",
+    "standingsUrl": "https://codeforces.com/gym/106887/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "OCPC 2025 Summer, Day 1: Pizza Contest 2",
+    "duration": 18000,
+    "participantNumber": 0,
+    "id": 106886,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106886",
+    "standingsUrl": "https://codeforces.com/gym/106886/standings"
   }
 ]
