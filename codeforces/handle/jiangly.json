@@ -6,6 +6,35 @@
   "submissions": [
     {
       "type": "codeforces",
+      "id": 401595905,
+      "creationTime": 1796921602,
+      "language": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "author": {
+        "members": [
+          "jiangly"
+        ],
+        "participantType": "PRACTICE",
+        "participantTime": -350562045
+      },
+      "problem": {
+        "type": "codeforces",
+        "id": "2119F",
+        "name": "Volcanic Eruptions",
+        "rating": 3300,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "greedy",
+          "shortest paths",
+          "trees"
+        ],
+        "problemUrl": "https://codeforces.com/contest/2119/problem/F"
+      },
+      "submissionUrl": "https://codeforces.com/contest/2119/submission/401595905"
+    },
+    {
+      "type": "codeforces",
       "id": 399574393,
       "creationTime": 1795415727,
       "language": "C++23 (GCC 14-64, msys2)",
