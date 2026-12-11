@@ -1,24 +1,9 @@
 {
   "version": "0.1.29",
-  "updateTime": 1796936799,
+  "updateTime": 1797027116,
   "history": {
-    "user": [
-      {
-        "name": "jiangly",
-        "newSubmissions": [
-          {
-            "platform": "codeforces",
-            "id": 401595905,
-            "pid": "2119F",
-            "name": "Volcanic Eruptions",
-            "verdict": "OK",
-            "creationTime": 1796921602
-          }
-        ],
-        "newContests": []
-      }
-    ],
+    "user": [],
     "contest": []
   },
-  "ref": "f22039a956581773ff3423f64d69c7d62146a915"
+  "ref": "2dd152b42c0edc344863ce14b6dd7a61c4b50534"
 }
