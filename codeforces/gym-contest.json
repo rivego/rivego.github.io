@@ -28431,6 +28431,17 @@
     "standingsUrl": "https://codeforces.com/gym/106886/standings"
   },
   {
+    "type": "codeforces/gym/icpc",
+    "name": "2026 Fall UT CS104c Final",
+    "startTime": 1797037200,
+    "duration": 7200,
+    "participantNumber": 0,
+    "id": 106891,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106891",
+    "standingsUrl": "https://codeforces.com/gym/106891/standings"
+  },
+  {
     "type": "codeforces/gym/ioi",
     "name": "Муниципальный этап ВсОШ по информатике в Липецкой области 2026 (9-11 классы)",
     "startTime": 1796882400,
@@ -28490,5 +28501,16 @@
     "phase": "FINISHED",
     "contestUrl": "https://codeforces.com/gym/106896",
     "standingsUrl": "https://codeforces.com/gym/106896/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
+    "name": "Concerine Cup 1",
+    "startTime": 1796986800,
+    "duration": 14400,
+    "participantNumber": 0,
+    "id": 106899,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106899",
+    "standingsUrl": "https://codeforces.com/gym/106899/standings"
   }
 ]
