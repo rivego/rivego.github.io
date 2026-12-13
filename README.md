@@ -3,7 +3,7 @@
 [![version](https://img.shields.io/npm/v/@cpany/cli?color=rgb%2850%2C203%2C86%29&label=CPany)](https://www.npmjs.com/package/@cpany/cli)
 
 <!-- START_SECTION: update_time -->
-更新时间：[2026-12-13 04:55](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Fetch+data&iso=202612131797108931000045531&p1=237)
+更新时间：[2026-12-14 04:08](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Fetch+data&iso=202612141797192507000040827&p1=237)
 <!-- END_SECTION: update_time -->
 
 ![members](./screenshot.png)
