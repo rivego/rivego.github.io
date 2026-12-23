@@ -28536,6 +28536,16 @@
   },
   {
     "type": "codeforces/gym/icpc",
+    "name": "SanSi Cup 2026 Final",
+    "duration": 14400,
+    "participantNumber": 0,
+    "id": 106913,
+    "phase": "FINISHED",
+    "contestUrl": "https://codeforces.com/gym/106913",
+    "standingsUrl": "https://codeforces.com/gym/106913/standings"
+  },
+  {
+    "type": "codeforces/gym/icpc",
     "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Final",
     "startTime": 1797732000,
     "duration": 14400,
@@ -28598,7 +28608,7 @@
   },
   {
     "type": "codeforces/gym/icpc",
-    "name": "2026 ICPC Kanpur Regionals",
+    "name": "2026 ICPC Indian Kanpur Regionals",
     "duration": 18000,
     "participantNumber": 0,
     "id": 106923,
