@@ -1,24 +1,9 @@
 {
   "version": "0.1.29",
-  "updateTime": 1798201649,
+  "updateTime": 1798236035,
   "history": {
-    "user": [
-      {
-        "name": "jiangly",
-        "newSubmissions": [
-          {
-            "platform": "codeforces",
-            "id": 403593599,
-            "pid": "2161H",
-            "name": "Cycle Sort",
-            "verdict": "OK",
-            "creationTime": 1798199587
-          }
-        ],
-        "newContests": []
-      }
-    ],
+    "user": [],
     "contest": []
   },
-  "ref": "b7b63c805024ca7bab6210caf383ff67fef4a759"
+  "ref": "a2e7b1e8a419ad215e057d74e05ece25736cbc57"
 }
