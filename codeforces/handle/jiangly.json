@@ -75,6 +75,7 @@
         "type": "codeforces",
         "id": "2287E2",
         "name": "Marisa Kirisame and the Game (Hard Version)",
+        "rating": 3500,
         "tags": [
           "dp",
           "games"
@@ -100,6 +101,7 @@
         "type": "codeforces",
         "id": "2287E1",
         "name": "Marisa Kirisame and the Game (Easy Version)",
+        "rating": 3400,
         "tags": [
           "dp",
           "games"
@@ -125,6 +127,7 @@
         "type": "codeforces",
         "id": "2287D",
         "name": "Patchouli Knowledge and the String",
+        "rating": 2700,
         "tags": [
           "binary search",
           "brute force",
@@ -154,6 +157,7 @@
         "type": "codeforces",
         "id": "2287C",
         "name": "Cirno and the Math Problem",
+        "rating": 2300,
         "tags": [
           "bitmasks",
           "brute force",
@@ -182,6 +186,7 @@
         "type": "codeforces",
         "id": "2287B",
         "name": "Satori Komeiji and the Metro",
+        "rating": 1700,
         "tags": [
           "binary search",
           "greedy",
@@ -208,6 +213,7 @@
         "type": "codeforces",
         "id": "2287A2",
         "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+        "rating": 1600,
         "tags": [
           "constructive algorithms",
           "interactive"
@@ -233,6 +239,7 @@
         "type": "codeforces",
         "id": "2287A1",
         "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+        "rating": 1000,
         "tags": [
           "dp",
           "greedy"
