@@ -157,7 +157,7 @@
         "type": "codeforces",
         "id": "2287C",
         "name": "Cirno and the Math Problem",
-        "rating": 2300,
+        "rating": 2500,
         "tags": [
           "bitmasks",
           "brute force",
@@ -348,7 +348,7 @@
         "type": "codeforces",
         "id": "2230F",
         "name": "Game on Growing Tree",
-        "rating": 2700,
+        "rating": 2900,
         "tags": [
           "binary search",
           "dfs and similar",
@@ -407,7 +407,7 @@
         "type": "codeforces",
         "id": "2223D",
         "name": "Zhily and Cycle",
-        "rating": 2800,
+        "rating": 2900,
         "tags": [
           "graphs",
           "greedy"
@@ -433,7 +433,7 @@
         "type": "codeforces",
         "id": "2223D",
         "name": "Zhily and Cycle",
-        "rating": 2800,
+        "rating": 2900,
         "tags": [
           "graphs",
           "greedy"
@@ -485,7 +485,7 @@
         "type": "codeforces",
         "id": "2272G",
         "name": "Ranges",
-        "rating": 2400,
+        "rating": 2500,
         "tags": [
           "data structures",
           "divide and conquer",
@@ -512,7 +512,7 @@
         "type": "codeforces",
         "id": "2272F",
         "name": "Tree Reduction Game",
-        "rating": 2300,
+        "rating": 2400,
         "tags": [
           "dfs and similar",
           "dp",
@@ -595,7 +595,7 @@
         "type": "codeforces",
         "id": "2272C",
         "name": "Yet Another Black Cell Problem",
-        "rating": 1300,
+        "rating": 1400,
         "tags": [
           "binary search",
           "constructive algorithms",
@@ -649,7 +649,7 @@
         "type": "codeforces",
         "id": "2272A",
         "name": "Maximize One MEX",
-        "rating": 800,
+        "rating": 900,
         "tags": [
           "brute force",
           "constructive algorithms",
@@ -757,7 +757,7 @@
         "type": "codeforces",
         "id": "2277D2",
         "name": "Number Operating (Hard Version)",
-        "rating": 2300,
+        "rating": 2400,
         "tags": [
           "bitmasks",
           "brute force",
@@ -785,7 +785,7 @@
         "type": "codeforces",
         "id": "2277D1",
         "name": "Number Operating (Easy Version)",
-        "rating": 1700,
+        "rating": 1800,
         "tags": [
           "binary search",
           "bitmasks",
@@ -1244,7 +1244,7 @@
         "type": "codeforces",
         "id": "2273E",
         "name": "Six-Seven Bags",
-        "rating": 2900,
+        "rating": 3000,
         "tags": [
           "brute force",
           "greedy",
@@ -1496,7 +1496,7 @@
         "type": "codeforces",
         "id": "2261D2",
         "name": "Come Be My Friend, Don't Be So Scared (Hard Version)",
-        "rating": 2400,
+        "rating": 2500,
         "tags": [
           "constructive algorithms",
           "data structures",
@@ -1632,7 +1632,7 @@
         "type": "codeforces",
         "id": "2273D",
         "name": "Aura Battle",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "brute force",
           "implementation",
@@ -1660,7 +1660,7 @@
         "type": "codeforces",
         "id": "2276G",
         "name": "Elimination of Players",
-        "rating": 2100,
+        "rating": 2900,
         "tags": [
           "combinatorics",
           "dp",
@@ -1687,7 +1687,7 @@
         "type": "codeforces",
         "id": "2276F",
         "name": "Permutation Coloring Game",
-        "rating": 2400,
+        "rating": 2500,
         "tags": [
           "brute force",
           "dp",
@@ -1939,7 +1939,7 @@
         "type": "codeforces",
         "id": "2273C",
         "name": "Matrix Puzzle",
-        "rating": 2100,
+        "rating": 2200,
         "tags": [
           "brute force",
           "data structures",
@@ -1968,7 +1968,7 @@
         "type": "codeforces",
         "id": "2273B",
         "name": "Robot Championship",
-        "rating": 1900,
+        "rating": 2000,
         "tags": [
           "constructive algorithms",
           "math"
@@ -1994,7 +1994,7 @@
         "type": "codeforces",
         "id": "2273A",
         "name": "Lavencia Oranges",
-        "rating": 1300,
+        "rating": 1400,
         "tags": [
           "binary search",
           "constructive algorithms",
@@ -2022,7 +2022,7 @@
         "type": "codeforces",
         "id": "2274B",
         "name": "Prefix",
-        "rating": 1100,
+        "rating": 1200,
         "tags": [
           "greedy"
         ],
@@ -2132,7 +2132,7 @@
         "type": "codeforces",
         "id": "2271E",
         "name": "Array Emptying",
-        "rating": 2100,
+        "rating": 2200,
         "tags": [
           "binary search",
           "data structures",
@@ -2371,7 +2371,7 @@
         "type": "codeforces",
         "id": "2268D",
         "name": "AghaBalaSar and Hamed",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "data structures",
           "dp",
@@ -2424,7 +2424,7 @@
         "type": "codeforces",
         "id": "2228E2",
         "name": "Amanojaku and Sequence (Hard Version)",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "combinatorics",
           "data structures",
@@ -2532,7 +2532,7 @@
         "type": "codeforces",
         "id": "2262A2",
         "name": "Floor of MEX (Hard Version)",
-        "rating": 1800,
+        "rating": 1900,
         "tags": [
           "dp",
           "implementation",
@@ -2880,7 +2880,7 @@
         "type": "codeforces",
         "id": "2257F2",
         "name": "Beaver's Jumping Track (Hard Version)",
-        "rating": 2700,
+        "rating": 2800,
         "tags": [
           "data structures",
           "dp",
@@ -2907,7 +2907,7 @@
         "type": "codeforces",
         "id": "2257F1",
         "name": "Beaver's Jumping Track (Easy Version)",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "data structures",
           "dp",
@@ -3041,7 +3041,7 @@
         "type": "codeforces",
         "id": "2260F",
         "name": "Edge Three-Coloring",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "brute force",
           "dfs and similar",
@@ -3205,7 +3205,7 @@
         "type": "codeforces",
         "id": "2249E1",
         "name": "String (Easy Version)",
-        "rating": 2800,
+        "rating": 3100,
         "tags": [
           "divide and conquer",
           "implementation",
@@ -3232,7 +3232,7 @@
         "type": "codeforces",
         "id": "2246F",
         "name": "Whoname and Unsorted Array",
-        "rating": 2900,
+        "rating": 3100,
         "tags": [
           "constructive algorithms"
         ],
@@ -3257,7 +3257,7 @@
         "type": "codeforces",
         "id": "2249E1",
         "name": "String (Easy Version)",
-        "rating": 2800,
+        "rating": 3100,
         "tags": [
           "divide and conquer",
           "implementation",
@@ -3284,7 +3284,7 @@
         "type": "codeforces",
         "id": "2252F",
         "name": "Spectral Components",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "dfs and similar",
           "dp",
@@ -3313,7 +3313,7 @@
         "type": "codeforces",
         "id": "2249E2",
         "name": "String (Hard Version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "divide and conquer",
           "implementation",
@@ -3340,7 +3340,7 @@
         "type": "codeforces",
         "id": "2252F",
         "name": "Spectral Components",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "dfs and similar",
           "dp",
@@ -3640,7 +3640,7 @@
         "type": "codeforces",
         "id": "2253F",
         "name": "4-beauty",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "bitmasks",
           "dp",
@@ -3669,7 +3669,7 @@
         "type": "codeforces",
         "id": "2237F",
         "name": "Paint the Array",
-        "rating": 2400,
+        "rating": 2500,
         "tags": [
           "data structures",
           "dp",
@@ -3724,7 +3724,7 @@
         "type": "codeforces",
         "id": "2252E",
         "name": "Generational Triplets",
-        "rating": 2100,
+        "rating": 2200,
         "tags": [
           "bitmasks",
           "combinatorics",
@@ -3856,7 +3856,7 @@
         "type": "codeforces",
         "id": "2245F",
         "name": "Familiar?",
-        "rating": 2800,
+        "rating": 2900,
         "tags": [
           "brute force",
           "combinatorics",
@@ -3938,7 +3938,7 @@
         "type": "codeforces",
         "id": "2245D2",
         "name": "Construct an Array (Hard Version)",
-        "rating": 2000,
+        "rating": 2100,
         "tags": [
           "2-sat",
           "constructive algorithms",
@@ -4313,7 +4313,7 @@
         "type": "codeforces",
         "id": "2239D",
         "name": "Hunting the Beast",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "combinatorics",
           "dp",
@@ -4425,7 +4425,7 @@
         "type": "codeforces",
         "id": "2239A",
         "name": "Nim Game Is XOR Game",
-        "rating": 1300,
+        "rating": 1400,
         "tags": [
           "constructive algorithms",
           "games",
@@ -4480,7 +4480,7 @@
         "type": "codeforces",
         "id": "2237G",
         "name": "Send GCDs",
-        "rating": 2900,
+        "rating": 3000,
         "tags": [
           "communication",
           "constructive algorithms",
@@ -5304,7 +5304,7 @@
         "type": "codeforces",
         "id": "2219D",
         "name": "MEX Replacement on Tree",
-        "rating": 2700,
+        "rating": 2800,
         "tags": [
           "data structures",
           "implementation",
@@ -5332,7 +5332,7 @@
         "type": "codeforces",
         "id": "2219D",
         "name": "MEX Replacement on Tree",
-        "rating": 2700,
+        "rating": 2800,
         "tags": [
           "data structures",
           "implementation",
@@ -5659,7 +5659,7 @@
         "type": "codeforces",
         "id": "2210F",
         "name": "A Simple Problem",
-        "rating": 2800,
+        "rating": 3000,
         "tags": [
           "binary search",
           "data structures",
@@ -5688,7 +5688,7 @@
         "type": "codeforces",
         "id": "2210F",
         "name": "A Simple Problem",
-        "rating": 2800,
+        "rating": 3000,
         "tags": [
           "binary search",
           "data structures",
@@ -6150,7 +6150,7 @@
         "type": "codeforces",
         "id": "2208E",
         "name": "Counting Cute Arrays",
-        "rating": 2700,
+        "rating": 2800,
         "tags": [
           "combinatorics",
           "dp"
@@ -6387,7 +6387,7 @@
         "type": "codeforces",
         "id": "2204G",
         "name": "Grid Path",
-        "rating": 2700,
+        "rating": 2800,
         "tags": [
           "dp",
           "graphs",
@@ -6414,7 +6414,7 @@
         "type": "codeforces",
         "id": "2204F",
         "name": "Sum of Fractions",
-        "rating": 2200,
+        "rating": 2300,
         "tags": [
           "binary search",
           "brute force",
@@ -6940,7 +6940,7 @@
         "type": "codeforces",
         "id": "2206G",
         "name": "Extra Transition",
-        "rating": 3100,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -6994,7 +6994,7 @@
         "type": "codeforces",
         "id": "2206G",
         "name": "Extra Transition",
-        "rating": 3100,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -7022,7 +7022,7 @@
         "type": "codeforces",
         "id": "2206G",
         "name": "Extra Transition",
-        "rating": 3100,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -7050,7 +7050,7 @@
         "type": "codeforces",
         "id": "2206I",
         "name": "Growth Factor",
-        "rating": 2900,
+        "rating": 3000,
         "tags": [
           "combinatorics",
           "dp",
@@ -7139,7 +7139,7 @@
         "type": "codeforces",
         "id": "2206I",
         "name": "Growth Factor",
-        "rating": 2900,
+        "rating": 3000,
         "tags": [
           "combinatorics",
           "dp",
@@ -7170,7 +7170,7 @@
         "type": "codeforces",
         "id": "2206I",
         "name": "Growth Factor",
-        "rating": 2900,
+        "rating": 3000,
         "tags": [
           "combinatorics",
           "dp",
@@ -7289,7 +7289,7 @@
         "type": "codeforces",
         "id": "2206C",
         "name": "Upside Down Dijkstra",
-        "rating": 2200,
+        "rating": 2300,
         "tags": [
           "dfs and similar"
         ],
@@ -7317,7 +7317,7 @@
         "type": "codeforces",
         "id": "2206D",
         "name": "Christmas Tree Un-decoration",
-        "rating": 2600,
+        "rating": 2900,
         "tags": [
           "data structures",
           "dp",
@@ -7404,7 +7404,7 @@
         "type": "codeforces",
         "id": "2206H",
         "name": "Reflect Sort",
-        "rating": 1800,
+        "rating": 1900,
         "tags": [
           "number theory"
         ],
@@ -7432,7 +7432,7 @@
         "type": "codeforces",
         "id": "2206K",
         "name": "Time Display Stickers",
-        "rating": 1300,
+        "rating": 1400,
         "tags": [
           "binary search"
         ],
@@ -7811,7 +7811,7 @@
         "type": "codeforces",
         "id": "2205E",
         "name": "Simons and Dividing the Rhythm",
-        "rating": 2100,
+        "rating": 2200,
         "tags": [
           "combinatorics",
           "data structures",
@@ -7842,7 +7842,7 @@
         "type": "codeforces",
         "id": "2205G",
         "name": "Simons and Diophantus Equation",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "brute force",
@@ -7927,7 +7927,7 @@
         "type": "codeforces",
         "id": "2205G",
         "name": "Simons and Diophantus Equation",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "brute force",
@@ -8126,7 +8126,7 @@
         "type": "codeforces",
         "id": "2203F",
         "name": "Binary Search with One Swap",
-        "rating": 2600,
+        "rating": 2800,
         "tags": [
           "binary search",
           "divide and conquer",
@@ -8156,7 +8156,7 @@
         "type": "codeforces",
         "id": "2201F2",
         "name": "Monotone Monochrome Matrices (Hard Version)",
-        "rating": 2800,
+        "rating": 3000,
         "tags": [
           "constructive algorithms",
           "data structures",
@@ -8184,7 +8184,7 @@
         "type": "codeforces",
         "id": "2201F2",
         "name": "Monotone Monochrome Matrices (Hard Version)",
-        "rating": 2800,
+        "rating": 3000,
         "tags": [
           "constructive algorithms",
           "data structures",
@@ -8554,7 +8554,7 @@
         "type": "codeforces",
         "id": "2195F",
         "name": "Parabola Independence",
-        "rating": 2000,
+        "rating": 2100,
         "tags": [
           "dp",
           "graphs",
@@ -8750,7 +8750,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8780,7 +8780,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8810,7 +8810,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8840,7 +8840,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8870,7 +8870,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8900,7 +8900,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8930,7 +8930,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8960,7 +8960,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -8990,7 +8990,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9020,7 +9020,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9050,7 +9050,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9080,7 +9080,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9110,7 +9110,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9140,7 +9140,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9198,7 +9198,7 @@
         "type": "codeforces",
         "id": "2194F2",
         "name": "Again Trees... (hard version)",
-        "rating": 3000,
+        "rating": 3100,
         "tags": [
           "bitmasks",
           "data structures",
@@ -9580,7 +9580,7 @@
         "type": "codeforces",
         "id": "2183F",
         "name": "Jumping Man",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "brute force",
           "combinatorics",
@@ -9664,7 +9664,7 @@
         "type": "codeforces",
         "id": "2187D",
         "name": "Cool Problem",
-        "rating": 2600,
+        "rating": 2700,
         "tags": [
           "bitmasks",
           "dp",
@@ -10150,7 +10150,7 @@
         "type": "codeforces",
         "id": "2189D1",
         "name": "Little String (Easy Version)",
-        "rating": 1900,
+        "rating": 2000,
         "tags": [
           "combinatorics",
           "dp",
@@ -10179,7 +10179,7 @@
         "type": "codeforces",
         "id": "2189D2",
         "name": "Little String (Hard Version)",
-        "rating": 2200,
+        "rating": 2300,
         "tags": [
           "combinatorics",
           "dp",
@@ -10622,7 +10622,7 @@
         "type": "codeforces",
         "id": "2190G",
         "name": "Maximize Determinant",
-        "rating": 3300,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -10647,7 +10647,7 @@
         "type": "codeforces",
         "id": "2190G",
         "name": "Maximize Determinant",
-        "rating": 3300,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -10672,7 +10672,7 @@
         "type": "codeforces",
         "id": "2190G",
         "name": "Maximize Determinant",
-        "rating": 3300,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -10697,7 +10697,7 @@
         "type": "codeforces",
         "id": "2190G",
         "name": "Maximize Determinant",
-        "rating": 3300,
+        "rating": 3500,
         "tags": [
           "graphs"
         ],
@@ -10823,7 +10823,7 @@
         "type": "codeforces",
         "id": "2190D",
         "name": "Prufer Vertex",
-        "rating": 2500,
+        "rating": 2600,
         "tags": [
           "combinatorics",
           "dsu",
